@@ -22,6 +22,5 @@ basic_exam-codes/
 └── bifurcation_diagram/
     ├── bifurcation_diagram.py
     └── README.md
-```
 
 Each folder contains the corresponding Python script and a README with instructions and details about its execution.
