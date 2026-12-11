@@ -11,16 +11,16 @@ basic_exam-codes/
 ├── README.md
 │
 ├── recurrence_plot/
-│   ├── recurrence_plot.py
-│   ├── Streamflow_Data_Camels/
-│   └── README.md
+│   recurrence_plot.py
+│   Streamflow_Data_Camels/
+│   README.md
 │
 ├── henon_phase_space/
-│   ├── henon_phase_space.py
-│   └── README.md
+│   henon_phase_space.py
+│   README.md
 │
 └── bifurcation_diagram/
-    ├── bifurcation_diagram.py
-    └── README.md
+    bifurcation_diagram.py
+    README.md
 
 Each folder contains the corresponding Python script and a README with instructions and details about its execution.
